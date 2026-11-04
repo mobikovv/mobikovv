@@ -1,6 +1,6 @@
 <div align="center">
 
-  # well-known-as (mobikov)
+  # mobikov
   
   *Creating Minecraft servers that inspire & building sleek Python applications.*
 
